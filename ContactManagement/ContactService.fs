@@ -1,0 +1,3 @@
+module ContactService
+
+open Models

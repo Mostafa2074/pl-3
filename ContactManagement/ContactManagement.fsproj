@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Models.fs" />
+    <Compile Include="ContactService.fs" />
+    <Compile Include="SearchService.fs" />
+    <Compile Include="UI.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+</Project>
